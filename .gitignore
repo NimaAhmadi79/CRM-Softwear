@@ -1,0 +1,15 @@
+# Compiled class files / build output
+*.class
+out/
+bin/
+build/
+target/
+
+# IntelliJ IDEA / editors
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
